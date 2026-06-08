@@ -1,6 +1,6 @@
 # Project Idea Board
 
-A simple project idea management application built with Vanilla JavaScript. The application allows users to create, organize, update, and remove project ideas while practicing core JavaScript concepts such as DOM manipulation, event handling, arrays, objects, and local storage.
+A simple project idea management program application built with Vanilla JavaScript. The application allows users to create, organize, update, and remove project ideas while practicing core JavaScript concepts such as arrays, array methods (findIndex(), splice()) objects, classes
 
 ## Features
 
